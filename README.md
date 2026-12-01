@@ -38,5 +38,17 @@ Copy-Item .\secrets.toml.example .\.streamlit\secrets.toml
 ZHIPU_API_KEY = "真实密钥"
 ```
 
+部署时必须把应用 Python 版本设为 **3.12**。仅添加 `runtime.txt` 不会
+自动修改已经创建的应用；若使用 Python 3.14，`rapidocr-onnxruntime`
+和旧版 Pillow 将无法安装。
+
+## 云端端到端实测
+
+| 场景 | 耗时 | 结果 |
+| --- | ---: | --- |
+| 纯文本粘贴 | 10.63 秒 | 3 件事 |
+| 7 页图文混排 PDF | 68.91 秒 | 8 件事 |
+| 单页扫描 PDF | 10.62 秒 | 3 件事 |
+
 云端为 Linux，不能使用 Windows OCR；部署环境必须安装并启用 RapidOCR。
 

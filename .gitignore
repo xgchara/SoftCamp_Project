@@ -8,6 +8,7 @@ __pycache__/
 .DS_Store
 outputs/
 _task_work/
+_deliverable_*/
 *.bak
 *_checked.txt
 
