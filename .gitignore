@@ -1,0 +1,13 @@
+.streamlit/secrets.toml
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+outputs/
+_task_work/
+*.bak
+*_checked.txt
+
