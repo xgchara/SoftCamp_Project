@@ -175,12 +175,14 @@
 | PDF（纯文字） | 20 页 | 0.33 秒 | RapidOCR 环境，无需 OCR；20 页正文和表格均提取 |
 | PDF（含截图） | 7 页 | Windows OCR 3.01 秒；RapidOCR 26.20 秒 | 两种环境均 0 个失败页；RapidOCR 字符更多但未做人工逐字标注 |
 | PDF（每页全屏 OCR） | 20 页 | Windows OCR 7.70 秒；RapidOCR 41.20 秒 | 最坏场景；RapidOCR 仍有 20 页图片标记、0 失败 |
-| 图片（手机拍照） | - | 待测 | 需要部署后补 |
+| 单页扫描 PDF（云端） | 1 页 | 10.62 秒 | 端到端含 RapidOCR 和 AI 抽取，识别出 3 件事 |
+| 图文混排 PDF（云端） | 7 页 | 68.91 秒 | 端到端含 RapidOCR 和 AI 抽取，识别出 8 件事 |
 
 ### 部署信息
 - 部署平台：Streamlit Community Cloud
-- 公网地址：部署完成后填写
-- 冷启动时间：部署完成后实测
+- 公网地址：https://softcamp-project.streamlit.app
+- Python：3.12
+- 冷启动时间：待实例休眠后实测
 - 免费额度限制：免费实例无访问会休眠，冷启动预计明显慢于热启动；
   单文件上限由应用设置为 50 MB
 - 已知部署坑：云端 Linux 使用 RapidOCR；OpenCV 需要 `packages.txt`

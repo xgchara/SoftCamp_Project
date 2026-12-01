@@ -32,6 +32,7 @@ Copy-Item .\secrets.toml.example .\.streamlit\secrets.toml
 - Main file path：`main.py`
 - Python 依赖：`requirements.txt`
 - Secrets：在应用的 Settings → Secrets 中填写
+- 当前公网地址：https://softcamp-project.streamlit.app
 
 ```toml
 ZHIPU_API_KEY = "真实密钥"
