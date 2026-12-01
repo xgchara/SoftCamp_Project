@@ -182,7 +182,8 @@
 - 部署平台：Streamlit Community Cloud
 - 公网地址：https://softcamp-project.streamlit.app
 - Python：3.12
-- 冷启动时间：待实例休眠后实测
+- 冷启动时间：强制重新部署后，首次请求到首页可交互 10.33 秒；
+  15 分钟无访问后的首次请求为 9.40 秒，报告采用较保守的 10.33 秒
 - 免费额度限制：免费实例无访问会休眠，冷启动预计明显慢于热启动；
   单文件上限由应用设置为 50 MB
 - 已知部署坑：云端 Linux 使用 RapidOCR；OpenCV 需要 `packages.txt`
